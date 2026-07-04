@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "postToolUse": [
+      {
+        "matcher": "Shell|Read|Grep",
+        "command": "node /path/to/ai-guide/hooks/cursor/codegraph-hook.cjs",
+        "timeout": 10
+      }
+    ]
+  }
+}
